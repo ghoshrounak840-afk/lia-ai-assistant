@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lia &amp; Jarvis AI</string>
+    <string name="accessibility_service_label">Lia &amp; Jarvis Auto Control</string>
+    <string name="accessibility_service_description">Allows Lia &amp; Jarvis to assist with taps such as sending scheduled WhatsApp messages, opening connectivity toggles, and guiding app installs when requested by voice.</string>
+    <string name="notification_listener_label">Lia &amp; Jarvis Reply Reader</string>
+</resources>
